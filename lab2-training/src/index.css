@@ -1,0 +1,21 @@
+body {
+  font: 16px/1.6 system-ui;
+  margin: 28px;
+}
+button,
+input {
+  font: inherit;
+  margin: 4px;
+}
+.app h1,
+button[aria-pressed='true'] {
+  color: #124b90;
+}
+.lists {
+  display: flex;
+  gap: 36px;
+  flex-wrap: wrap;
+}
+pre {
+  white-space: pre-wrap;
+}

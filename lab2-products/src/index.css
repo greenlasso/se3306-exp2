@@ -1,0 +1,21 @@
+body {
+  font: 16px/1.6 system-ui;
+  margin: 32px;
+}
+label {
+  display: block;
+}
+input {
+  font: inherit;
+}
+table {
+  margin-top: 12px;
+  min-width: 230px;
+}
+td,
+th {
+  padding: 4px;
+}
+.sold {
+  color: #b00020;
+}
