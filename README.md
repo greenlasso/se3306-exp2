@@ -2,7 +2,7 @@
 
 [打开博客](https://se3306-exp2-reece20.reecexiaohao.chatgpt.site/) · [实验报告](实验二_报告.md) · [截图清单](screenshots/README.md) · [AI 审查](ai-review.md) · [AI 使用声明](AI使用声明.md)
 
-按指导书顺序保留四个独立的 Vite 工程。博客含任务 4 的中间阶段及任务 5 的最终版。运行截图与本人观察待补。
+按指导书顺序保留四个独立的 Vite 工程。博客含任务 4 的中间阶段及任务 5 的最终版。报告按任务收录 39 张实测截图。
 
 ## 本地运行
 
