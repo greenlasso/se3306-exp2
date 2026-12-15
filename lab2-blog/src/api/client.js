@@ -1,4 +1,4 @@
-const BASE_URL = import.meta.env.PROD ? '' : 'http://localhost:3000' // 接入自己后台时填 "https://你的域名/api"
+const BASE_URL = import.meta.env.PROD ? '' : 'http://127.0.0.1:3001' // 接入自己后台时填 "https://你的域名/api"
 const USE_MOCK = BASE_URL === '' // 空地址 = 使用模拟后台数据
 import { mockRequest } from './mock'
 export async function request(path, options = {}) {
@@ -10,7 +10,7 @@ export async function request(path, options = {}) {
   }
   const res = await fetch(
     (options.method === 'POST' && location.search === '?fail=1'
-      ? 'http://localhost:3999'
+      ? 'http://127.0.0.1:3999'
       : BASE_URL) + path,
     {
       headers: { 'Content-Type': 'application/json' },

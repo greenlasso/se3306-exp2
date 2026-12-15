@@ -133,3 +133,15 @@ time {
     display: inline-block;
   }
 }
+
+article {
+  position: relative;
+}
+.title::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+article > button {
+  position: relative;
+}
